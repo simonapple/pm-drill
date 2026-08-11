@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PM Interview Drill</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+  <h1>PM Interview Drill</h1>
+
+  <div class="filter-row">
+    <label for="difficultyFilter">Difficulty</label>
+    <select id="difficultyFilter">
+      <option value="all">All</option>
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
+
+  <section class="card">
+    <span id="difficultyBadge" class="badge"></span>
+    <p id="question">Loading question...</p>
+  </section>
+
+  <div class="timer" id="timer">5:00</div>
+
+  <div class="controls">
+    <button id="nextBtn" class="btn btn-primary">Next Question</button>
+    <button id="startBtn" class="btn">Start 5-min Timer</button>
+    <button id="resetBtn" class="btn">Reset Timer</button>
+  </div>
+</main>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

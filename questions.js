@@ -1,0 +1,17 @@
+const QUESTIONS = [
+  { text: "Design a product to help elderly people stay socially connected.", difficulty: "medium" },
+  { text: "How would you improve the checkout experience for an e-commerce app?", difficulty: "easy" },
+  { text: "A key metric for our messaging app has dropped 10% this week. How would you investigate?", difficulty: "hard" },
+  { text: "Design an alarm clock for the visually impaired.", difficulty: "easy" },
+  { text: "How would you redesign the vending machine?", difficulty: "easy" },
+  { text: "Walk me through how you'd prioritize a roadmap with three competing stakeholder requests.", difficulty: "hard" },
+  { text: "Design a product to reduce food waste in restaurants.", difficulty: "medium" },
+  { text: "How would you measure the success of a new 'dark mode' feature?", difficulty: "medium" },
+  { text: "Design an app to help commuters share rides in a city with poor public transit.", difficulty: "medium" },
+  { text: "Our app's daily active users are flat despite growing installs. What do you do?", difficulty: "hard" },
+  { text: "Design a feature to help remote teams feel more connected.", difficulty: "medium" },
+  { text: "How would you decide whether to build a feature requested by your biggest enterprise customer?", difficulty: "hard" },
+  { text: "Design a product for parents to manage their kids' screen time.", difficulty: "medium" },
+  { text: "You have two weeks and one engineer. How do you decide what to ship?", difficulty: "hard" },
+  { text: "Design an onboarding flow for a fitness app targeting first-time gym-goers.", difficulty: "easy" },
+];

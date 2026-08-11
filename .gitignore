@@ -1,0 +1,11 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# In case any tooling/dependencies get added later
+node_modules/
+.env
